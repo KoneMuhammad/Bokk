@@ -193,7 +193,7 @@ function App() {
 
       <header className="hero" data-animate>
         <div className="hero-badge">track your assignments</div>
-        <h1 className="hero-title">Coursework, in motion.</h1>
+        <h1 className="hero-title">Bokk</h1>
         <p className="hero-subtitle">
           A study desk for NYC coursework — organize what is due, follow a
           clear path, and make steady progress.
